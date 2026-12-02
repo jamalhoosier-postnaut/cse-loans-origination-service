@@ -21,7 +21,7 @@ examples:
               "applicationId": "string",
               "documentType": "string",
               "fileName": "string",
-              "uploadedAt": "2010-06-26T15:40:53.664Z",
+              "uploadedAt": "1951-08-06T20:07:36.061Z",
               "verificationStatus": "rejected"
             },
             {
@@ -29,7 +29,7 @@ examples:
               "applicationId": "string",
               "documentType": "string",
               "fileName": "string",
-              "uploadedAt": "2006-07-18T11:23:46.223Z",
+              "uploadedAt": "2014-07-30T13:53:37.461Z",
               "verificationStatus": "verified"
             }
           ]

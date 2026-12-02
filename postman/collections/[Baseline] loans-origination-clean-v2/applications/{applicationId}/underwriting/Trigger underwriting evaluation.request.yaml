@@ -27,9 +27,9 @@ examples:
           {
             "applicationId": "string",
             "status": "in_progress",
-            "decision": "denied",
-            "riskScore": 33,
-            "evaluatedAt": "2021-04-21T18:03:51.896Z"
+            "decision": "approved",
+            "riskScore": 22,
+            "evaluatedAt": "2004-03-09T02:42:09.132Z"
           }
       headers:
         - key: Content-Type
