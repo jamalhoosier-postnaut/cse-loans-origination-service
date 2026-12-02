@@ -30,8 +30,8 @@ examples:
             "applicationId": "string",
             "documentType": "string",
             "fileName": "string",
-            "uploadedAt": "2017-04-23T00:34:24.166Z",
-            "verificationStatus": "pending"
+            "uploadedAt": "1988-08-10T04:34:19.558Z",
+            "verificationStatus": "verified"
           }
       headers:
         - key: Content-Type

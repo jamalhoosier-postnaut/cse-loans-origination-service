@@ -16,7 +16,7 @@ body:
     - key: file
       type: file
     - key: documentType
-      value: bank_statement
+      value: identity
       type: text
 scripts:
   - type: afterResponse
@@ -48,8 +48,8 @@ examples:
             "applicationId": "string",
             "documentType": "string",
             "fileName": "string",
-            "uploadedAt": "1985-09-21T00:55:05.514Z",
-            "verificationStatus": "verified"
+            "uploadedAt": "1985-02-05T02:11:17.328Z",
+            "verificationStatus": "pending"
           }
       headers:
         - key: Content-Type

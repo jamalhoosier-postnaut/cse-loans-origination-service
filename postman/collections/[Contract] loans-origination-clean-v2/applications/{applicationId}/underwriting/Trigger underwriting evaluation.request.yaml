@@ -191,9 +191,9 @@ examples:
           {
             "applicationId": "string",
             "status": "in_progress",
-            "decision": "referred_to_manual",
-            "riskScore": 51,
-            "evaluatedAt": "1946-12-04T12:50:23.907Z"
+            "decision": "approved",
+            "riskScore": 15,
+            "evaluatedAt": "1990-08-22T14:00:04.546Z"
           }
       headers:
         - key: Content-Type

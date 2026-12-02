@@ -26,10 +26,10 @@ examples:
         content: |-
           {
             "applicationId": "string",
-            "status": "pending",
+            "status": "in_progress",
             "decision": "referred_to_manual",
-            "riskScore": 24,
-            "evaluatedAt": "1972-03-15T18:02:30.617Z"
+            "riskScore": 76,
+            "evaluatedAt": "2007-11-15T19:01:32.308Z"
           }
       headers:
         - key: Content-Type

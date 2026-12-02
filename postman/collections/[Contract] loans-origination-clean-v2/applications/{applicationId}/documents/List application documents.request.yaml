@@ -182,15 +182,15 @@ examples:
               "applicationId": "string",
               "documentType": "string",
               "fileName": "string",
-              "uploadedAt": "1974-04-22T23:30:27.638Z",
-              "verificationStatus": "rejected"
+              "uploadedAt": "2018-06-02T09:31:46.655Z",
+              "verificationStatus": "verified"
             },
             {
               "id": "string",
               "applicationId": "string",
               "documentType": "string",
               "fileName": "string",
-              "uploadedAt": "2014-05-30T21:28:26.721Z",
+              "uploadedAt": "2023-07-04T05:12:58.492Z",
               "verificationStatus": "verified"
             }
           ]
