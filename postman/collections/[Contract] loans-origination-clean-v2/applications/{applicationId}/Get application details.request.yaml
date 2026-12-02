@@ -292,17 +292,17 @@ examples:
             "id": "string",
             "applicantId": "string",
             "productType": "string",
-            "requestedAmount": 2576.3683027035977,
-            "termMonths": 9698,
+            "requestedAmount": 4385.906804694,
+            "termMonths": 3924,
             "status": "under_review",
-            "createdAt": "1974-10-17T15:26:17.439Z",
-            "updatedAt": "2023-01-08T03:14:02.576Z",
+            "createdAt": "1989-08-20T10:45:18.523Z",
+            "updatedAt": "1966-01-26T11:51:53.032Z",
             "underwritingResult": {
               "applicationId": "string",
-              "status": "in_progress",
-              "decision": "approved",
-              "riskScore": 93,
-              "evaluatedAt": "1960-06-28T00:22:00.319Z"
+              "status": "pending",
+              "decision": "denied",
+              "riskScore": 49,
+              "evaluatedAt": "1959-12-28T01:47:53.547Z"
             }
           }
       headers:

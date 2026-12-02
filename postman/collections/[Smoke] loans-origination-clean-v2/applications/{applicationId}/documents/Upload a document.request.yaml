@@ -16,7 +16,7 @@ body:
     - key: file
       type: file
     - key: documentType
-      value: income_verification
+      value: bank_statement
       type: text
 scripts:
   - type: afterResponse
@@ -48,8 +48,8 @@ examples:
             "applicationId": "string",
             "documentType": "string",
             "fileName": "string",
-            "uploadedAt": "2023-03-01T02:27:30.125Z",
-            "verificationStatus": "verified"
+            "uploadedAt": "1989-08-05T14:00:57.372Z",
+            "verificationStatus": "pending"
           }
       headers:
         - key: Content-Type

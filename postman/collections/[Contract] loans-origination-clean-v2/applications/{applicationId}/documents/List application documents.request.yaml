@@ -182,7 +182,7 @@ examples:
               "applicationId": "string",
               "documentType": "string",
               "fileName": "string",
-              "uploadedAt": "1955-01-26T06:33:05.822Z",
+              "uploadedAt": "1952-01-22T23:12:36.332Z",
               "verificationStatus": "rejected"
             },
             {
@@ -190,8 +190,8 @@ examples:
               "applicationId": "string",
               "documentType": "string",
               "fileName": "string",
-              "uploadedAt": "1988-07-22T04:21:18.233Z",
-              "verificationStatus": "pending"
+              "uploadedAt": "2006-06-29T14:01:20.022Z",
+              "verificationStatus": "rejected"
             }
           ]
       headers:
