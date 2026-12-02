@@ -28,8 +28,8 @@ examples:
             "applicationId": "string",
             "status": "failed",
             "decision": "denied",
-            "riskScore": 3,
-            "evaluatedAt": "1976-12-09T15:58:08.055Z"
+            "riskScore": 23,
+            "evaluatedAt": "2009-09-27T07:01:33.847Z"
           }
       headers:
         - key: Content-Type

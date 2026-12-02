@@ -16,7 +16,7 @@ body:
     - key: file
       type: file
     - key: documentType
-      value: employment_letter
+      value: identity
       type: text
 scripts:
   - type: afterResponse
@@ -48,8 +48,8 @@ examples:
             "applicationId": "string",
             "documentType": "string",
             "fileName": "string",
-            "uploadedAt": "1996-07-15T07:37:25.830Z",
-            "verificationStatus": "rejected"
+            "uploadedAt": "2008-06-17T23:27:34.319Z",
+            "verificationStatus": "verified"
           }
       headers:
         - key: Content-Type

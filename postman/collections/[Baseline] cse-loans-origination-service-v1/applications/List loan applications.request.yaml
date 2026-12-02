@@ -29,40 +29,40 @@ examples:
                 "id": "string",
                 "applicantId": "string",
                 "productType": "string",
-                "requestedAmount": 8930.57562330167,
-                "termMonths": 2873,
-                "status": "under_review",
-                "createdAt": "2024-05-28T04:12:32.133Z",
-                "updatedAt": "1949-06-01T23:10:21.764Z",
+                "requestedAmount": 9790.551439459794,
+                "termMonths": 1372,
+                "status": "withdrawn",
+                "createdAt": "1948-11-25T21:23:50.387Z",
+                "updatedAt": "1958-10-08T01:33:00.711Z",
                 "underwritingResult": {
                   "applicationId": "string",
-                  "status": "failed",
-                  "decision": "denied",
-                  "riskScore": 48,
-                  "evaluatedAt": "1949-06-03T22:47:03.252Z"
+                  "status": "completed",
+                  "decision": "referred_to_manual",
+                  "riskScore": 7,
+                  "evaluatedAt": "1979-05-14T13:47:16.725Z"
                 }
               },
               {
                 "id": "string",
                 "applicantId": "string",
                 "productType": "string",
-                "requestedAmount": 3715.922736244579,
-                "termMonths": 3923,
-                "status": "under_review",
-                "createdAt": "2024-05-04T10:26:16.951Z",
-                "updatedAt": "2022-07-12T12:40:51.387Z",
+                "requestedAmount": 3320.164956892638,
+                "termMonths": 420,
+                "status": "denied",
+                "createdAt": "1978-10-26T23:10:42.358Z",
+                "updatedAt": "2014-08-30T05:10:36.159Z",
                 "underwritingResult": {
                   "applicationId": "string",
-                  "status": "in_progress",
-                  "decision": "referred_to_manual",
+                  "status": "completed",
+                  "decision": "denied",
                   "riskScore": 26,
-                  "evaluatedAt": "1982-04-01T10:22:35.868Z"
+                  "evaluatedAt": "1966-06-27T12:38:51.405Z"
                 }
               }
             ],
-            "total": 1561,
-            "limit": 8418,
-            "offset": 3171
+            "total": 3584,
+            "limit": 9953,
+            "offset": 263
           }
       headers:
         - key: Content-Type
