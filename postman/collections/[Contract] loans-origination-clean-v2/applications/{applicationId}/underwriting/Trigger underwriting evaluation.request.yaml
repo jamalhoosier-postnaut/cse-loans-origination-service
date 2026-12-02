@@ -190,10 +190,10 @@ examples:
         content: |-
           {
             "applicationId": "string",
-            "status": "in_progress",
+            "status": "completed",
             "decision": "approved",
-            "riskScore": 15,
-            "evaluatedAt": "1990-08-22T14:00:04.546Z"
+            "riskScore": 93,
+            "evaluatedAt": "1981-03-27T23:54:35.992Z"
           }
       headers:
         - key: Content-Type
