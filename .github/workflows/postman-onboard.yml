@@ -30,7 +30,7 @@ jobs:
         id: bootstrap
         uses: postman-cs/postman-bootstrap-action@v0
         with:
-          project-name: cse-loans-origination-service-v1
+          project-name: loans-origination-clean-v2
           domain: lending
           domain-code: LEND
           requester-email: jamal.hoosier@postman.com
@@ -43,7 +43,7 @@ jobs:
       - name: Repo Sync (export + mock + monitor)
         uses: postman-cs/postman-repo-sync-action@v0
         with:
-          project-name: cse-loans-origination-service-v1
+          project-name: loans-origination-clean-v2
           workspace-id: ${{ steps.bootstrap.outputs.workspace-id }}
           baseline-collection-id: ${{ steps.bootstrap.outputs.baseline-collection-id }}
           smoke-collection-id: ${{ steps.bootstrap.outputs.smoke-collection-id }}
@@ -54,3 +54,4 @@ jobs:
           postman-api-key: ${{ secrets.POSTMAN_API_KEY }}
           postman-access-token: ${{ steps.postman_token.outputs.token }}
           github-token: ${{ github.token }}
+
