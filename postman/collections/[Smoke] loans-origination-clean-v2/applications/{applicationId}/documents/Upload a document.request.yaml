@@ -16,7 +16,7 @@ body:
     - key: file
       type: file
     - key: documentType
-      value: bank_statement
+      value: employment_letter
       type: text
 scripts:
   - type: afterResponse
@@ -48,7 +48,7 @@ examples:
             "applicationId": "string",
             "documentType": "string",
             "fileName": "string",
-            "uploadedAt": "1983-06-21T05:51:41.748Z",
+            "uploadedAt": "1995-09-16T22:31:43.687Z",
             "verificationStatus": "verified"
           }
       headers:

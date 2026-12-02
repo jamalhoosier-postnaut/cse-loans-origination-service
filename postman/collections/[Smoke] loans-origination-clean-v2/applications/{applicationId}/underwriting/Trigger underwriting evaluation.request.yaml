@@ -44,10 +44,10 @@ examples:
         content: |-
           {
             "applicationId": "string",
-            "status": "in_progress",
-            "decision": "denied",
-            "riskScore": 18,
-            "evaluatedAt": "1963-10-26T13:56:23.318Z"
+            "status": "failed",
+            "decision": "approved",
+            "riskScore": 16,
+            "evaluatedAt": "1953-10-29T05:10:30.258Z"
           }
       headers:
         - key: Content-Type

@@ -39,16 +39,16 @@ examples:
               "applicationId": "string",
               "documentType": "string",
               "fileName": "string",
-              "uploadedAt": "1970-12-14T03:37:50.691Z",
-              "verificationStatus": "rejected"
+              "uploadedAt": "1960-12-04T15:13:29.710Z",
+              "verificationStatus": "pending"
             },
             {
               "id": "string",
               "applicationId": "string",
               "documentType": "string",
               "fileName": "string",
-              "uploadedAt": "1997-04-14T02:49:50.795Z",
-              "verificationStatus": "rejected"
+              "uploadedAt": "2025-05-08T12:02:27.812Z",
+              "verificationStatus": "verified"
             }
           ]
       headers:
