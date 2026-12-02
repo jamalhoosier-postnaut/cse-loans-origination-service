@@ -1,13 +1,13 @@
 type: http
 name: List loan applications
-url: '{{baseUrl}}/applications?status=submitted&productType=home_equity&limit=25&offset=0'
+url: '{{baseUrl}}/applications?status=withdrawn&productType=home_equity&limit=25&offset=0'
 method: GET
 headers:
   - key: Accept
     value: application/json
 queryParams:
   - key: status
-    value: submitted
+    value: withdrawn
     description: Filter by application status
   - key: productType
     value: home_equity
@@ -29,40 +29,40 @@ examples:
                 "id": "string",
                 "applicantId": "string",
                 "productType": "string",
-                "requestedAmount": 1272.7251094019844,
-                "termMonths": 6577,
+                "requestedAmount": 1989.3003762474016,
+                "termMonths": 3103,
                 "status": "withdrawn",
-                "createdAt": "1968-07-21T20:41:56.960Z",
-                "updatedAt": "1957-03-12T08:26:17.280Z",
+                "createdAt": "1968-02-06T00:26:11.416Z",
+                "updatedAt": "1982-06-30T03:06:59.244Z",
                 "underwritingResult": {
                   "applicationId": "string",
-                  "status": "failed",
+                  "status": "completed",
                   "decision": "referred_to_manual",
-                  "riskScore": 17,
-                  "evaluatedAt": "2026-06-25T00:21:57.292Z"
+                  "riskScore": 12,
+                  "evaluatedAt": "2020-09-12T22:05:11.765Z"
                 }
               },
               {
                 "id": "string",
                 "applicantId": "string",
                 "productType": "string",
-                "requestedAmount": 1030.5523711537157,
-                "termMonths": 5211,
-                "status": "withdrawn",
-                "createdAt": "1953-07-20T04:02:53.053Z",
-                "updatedAt": "2013-08-01T17:56:15.279Z",
+                "requestedAmount": 693.806483962398,
+                "termMonths": 9943,
+                "status": "approved",
+                "createdAt": "2007-07-02T21:56:24.479Z",
+                "updatedAt": "2004-07-17T18:54:06.286Z",
                 "underwritingResult": {
                   "applicationId": "string",
-                  "status": "in_progress",
-                  "decision": "referred_to_manual",
-                  "riskScore": 88,
-                  "evaluatedAt": "1992-12-25T20:04:55.746Z"
+                  "status": "pending",
+                  "decision": "approved",
+                  "riskScore": 1,
+                  "evaluatedAt": "1999-05-26T07:05:07.182Z"
                 }
               }
             ],
-            "total": 3298,
-            "limit": 2711,
-            "offset": 7520
+            "total": 1005,
+            "limit": 2880,
+            "offset": 7566
           }
       headers:
         - key: Content-Type
