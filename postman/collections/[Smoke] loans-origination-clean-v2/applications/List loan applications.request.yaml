@@ -1,16 +1,16 @@
 type: http
 name: List loan applications
-url: '{{baseUrl}}/applications?status=approved&productType=home_equity&limit=25&offset=0'
+url: '{{baseUrl}}/applications?status=denied&productType=auto_loan&limit=25&offset=0'
 method: GET
 headers:
   - key: Accept
     value: application/json
 queryParams:
   - key: status
-    value: approved
+    value: denied
     description: Filter by application status
   - key: productType
-    value: home_equity
+    value: auto_loan
     description: Filter by loan product type
   - key: limit
     value: '25'
@@ -47,40 +47,40 @@ examples:
                 "id": "string",
                 "applicantId": "string",
                 "productType": "string",
-                "requestedAmount": 4170.041004596105,
-                "termMonths": 539,
-                "status": "denied",
-                "createdAt": "1990-10-20T02:52:30.118Z",
-                "updatedAt": "1989-11-19T10:32:53.092Z",
+                "requestedAmount": 6699.284916936963,
+                "termMonths": 8182,
+                "status": "approved",
+                "createdAt": "1968-05-22T18:33:22.338Z",
+                "updatedAt": "1983-01-09T14:18:27.330Z",
                 "underwritingResult": {
                   "applicationId": "string",
-                  "status": "in_progress",
+                  "status": "completed",
                   "decision": "referred_to_manual",
-                  "riskScore": 10,
-                  "evaluatedAt": "1950-05-15T13:36:41.216Z"
+                  "riskScore": 16,
+                  "evaluatedAt": "1996-09-14T17:48:19.406Z"
                 }
               },
               {
                 "id": "string",
                 "applicantId": "string",
                 "productType": "string",
-                "requestedAmount": 3634.8999139931893,
-                "termMonths": 2964,
-                "status": "approved",
-                "createdAt": "2003-09-04T21:28:07.096Z",
-                "updatedAt": "1948-05-14T10:07:20.800Z",
+                "requestedAmount": 9455.46076148905,
+                "termMonths": 3970,
+                "status": "denied",
+                "createdAt": "1957-05-02T10:25:58.448Z",
+                "updatedAt": "2010-08-26T13:58:35.485Z",
                 "underwritingResult": {
                   "applicationId": "string",
                   "status": "pending",
                   "decision": "referred_to_manual",
-                  "riskScore": 42,
-                  "evaluatedAt": "2015-12-30T17:38:20.505Z"
+                  "riskScore": 17,
+                  "evaluatedAt": "2026-05-15T14:21:47.102Z"
                 }
               }
             ],
-            "total": 1640,
-            "limit": 3180,
-            "offset": 3758
+            "total": 3603,
+            "limit": 1329,
+            "offset": 6416
           }
       headers:
         - key: Content-Type

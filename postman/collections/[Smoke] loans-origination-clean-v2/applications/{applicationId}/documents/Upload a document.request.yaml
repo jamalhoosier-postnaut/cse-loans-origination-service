@@ -16,7 +16,7 @@ body:
     - key: file
       type: file
     - key: documentType
-      value: tax_return
+      value: income_verification
       type: text
 scripts:
   - type: afterResponse
@@ -48,8 +48,8 @@ examples:
             "applicationId": "string",
             "documentType": "string",
             "fileName": "string",
-            "uploadedAt": "1988-01-24T04:06:22.969Z",
-            "verificationStatus": "pending"
+            "uploadedAt": "2023-03-01T02:27:30.125Z",
+            "verificationStatus": "verified"
           }
       headers:
         - key: Content-Type

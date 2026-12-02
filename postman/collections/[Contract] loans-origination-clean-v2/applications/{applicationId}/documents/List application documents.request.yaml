@@ -182,16 +182,16 @@ examples:
               "applicationId": "string",
               "documentType": "string",
               "fileName": "string",
-              "uploadedAt": "1949-08-17T19:48:22.904Z",
-              "verificationStatus": "pending"
+              "uploadedAt": "1955-01-26T06:33:05.822Z",
+              "verificationStatus": "rejected"
             },
             {
               "id": "string",
               "applicationId": "string",
               "documentType": "string",
               "fileName": "string",
-              "uploadedAt": "1959-02-02T17:31:03.582Z",
-              "verificationStatus": "verified"
+              "uploadedAt": "1988-07-22T04:21:18.233Z",
+              "verificationStatus": "pending"
             }
           ]
       headers:
