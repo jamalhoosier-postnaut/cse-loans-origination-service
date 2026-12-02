@@ -39,7 +39,7 @@ examples:
               "applicationId": "string",
               "documentType": "string",
               "fileName": "string",
-              "uploadedAt": "2007-07-18T01:25:56.810Z",
+              "uploadedAt": "2012-02-12T18:39:54.628Z",
               "verificationStatus": "pending"
             },
             {
@@ -47,8 +47,8 @@ examples:
               "applicationId": "string",
               "documentType": "string",
               "fileName": "string",
-              "uploadedAt": "2024-08-02T03:17:01.155Z",
-              "verificationStatus": "rejected"
+              "uploadedAt": "1974-06-19T22:31:12.675Z",
+              "verificationStatus": "verified"
             }
           ]
       headers:

@@ -16,7 +16,7 @@ body:
     - key: file
       type: file
     - key: documentType
-      value: tax_return
+      value: bank_statement
       type: text
 examples:
   - response:
@@ -30,8 +30,8 @@ examples:
             "applicationId": "string",
             "documentType": "string",
             "fileName": "string",
-            "uploadedAt": "1989-08-01T09:33:59.286Z",
-            "verificationStatus": "pending"
+            "uploadedAt": "1971-06-16T14:55:21.034Z",
+            "verificationStatus": "rejected"
           }
       headers:
         - key: Content-Type

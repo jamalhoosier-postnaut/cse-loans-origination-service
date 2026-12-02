@@ -16,7 +16,7 @@ body:
     - key: file
       type: file
     - key: documentType
-      value: income_verification
+      value: employment_letter
       type: text
 scripts:
   - type: afterResponse
@@ -181,8 +181,8 @@ examples:
             "applicationId": "string",
             "documentType": "string",
             "fileName": "string",
-            "uploadedAt": "1983-11-01T20:05:06.061Z",
-            "verificationStatus": "pending"
+            "uploadedAt": "1991-04-08T01:42:42.085Z",
+            "verificationStatus": "rejected"
           }
       headers:
         - key: Content-Type

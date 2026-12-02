@@ -342,17 +342,17 @@ examples:
             "id": "string",
             "applicantId": "string",
             "productType": "string",
-            "requestedAmount": 5177.3714390662735,
-            "termMonths": 2670,
-            "status": "withdrawn",
-            "createdAt": "1996-06-06T03:42:24.226Z",
-            "updatedAt": "2014-01-30T20:37:38.946Z",
+            "requestedAmount": 9579.867806411537,
+            "termMonths": 278,
+            "status": "denied",
+            "createdAt": "1982-11-24T19:17:14.498Z",
+            "updatedAt": "1985-06-09T02:34:59.625Z",
             "underwritingResult": {
               "applicationId": "string",
               "status": "in_progress",
               "decision": "approved",
-              "riskScore": 39,
-              "evaluatedAt": "1995-09-02T02:25:50.965Z"
+              "riskScore": 91,
+              "evaluatedAt": "1964-06-02T08:17:13.791Z"
             }
           }
       headers:

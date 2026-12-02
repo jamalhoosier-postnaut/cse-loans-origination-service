@@ -191,9 +191,9 @@ examples:
           {
             "applicationId": "string",
             "status": "pending",
-            "decision": "denied",
-            "riskScore": 6,
-            "evaluatedAt": "2017-12-05T15:45:34.879Z"
+            "decision": "approved",
+            "riskScore": 9,
+            "evaluatedAt": "1982-01-02T23:53:54.102Z"
           }
       headers:
         - key: Content-Type
