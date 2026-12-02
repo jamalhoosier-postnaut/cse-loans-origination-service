@@ -1,0 +1,70 @@
+type: http
+name: List loan applications
+url: '{{baseUrl}}/applications?status=withdrawn&productType=personal_loan&limit=25&offset=0'
+method: GET
+headers:
+  - key: Accept
+    value: application/json
+queryParams:
+  - key: status
+    value: withdrawn
+    description: Filter by application status
+  - key: productType
+    value: personal_loan
+    description: Filter by loan product type
+  - key: limit
+    value: '25'
+  - key: offset
+    value: '0'
+examples:
+  - response:
+      statusCode: 200
+      statusText: OK
+      body:
+        type: json
+        content: |-
+          {
+            "data": [
+              {
+                "id": "string",
+                "applicantId": "string",
+                "productType": "string",
+                "requestedAmount": 1054.7286379441146,
+                "termMonths": 3969,
+                "status": "under_review",
+                "createdAt": "1975-12-30T23:06:57.142Z",
+                "updatedAt": "2023-12-01T13:45:33.948Z",
+                "underwritingResult": {
+                  "applicationId": "string",
+                  "status": "in_progress",
+                  "decision": "approved",
+                  "riskScore": 36,
+                  "evaluatedAt": "1964-10-14T16:31:05.045Z"
+                }
+              },
+              {
+                "id": "string",
+                "applicantId": "string",
+                "productType": "string",
+                "requestedAmount": 2682.2709153357514,
+                "termMonths": 7286,
+                "status": "submitted",
+                "createdAt": "2016-03-09T03:09:31.663Z",
+                "updatedAt": "1999-02-13T04:34:43.157Z",
+                "underwritingResult": {
+                  "applicationId": "string",
+                  "status": "in_progress",
+                  "decision": "referred_to_manual",
+                  "riskScore": 32,
+                  "evaluatedAt": "2020-07-18T11:39:11.302Z"
+                }
+              }
+            ],
+            "total": 3314,
+            "limit": 3563,
+            "offset": 6876
+          }
+      headers:
+        - key: Content-Type
+          value: application/json
+    name: List of applications
