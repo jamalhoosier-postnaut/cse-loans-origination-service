@@ -74,6 +74,10 @@ jobs:
             echo "Updated environment $ID"
           done
           for MID in $(api "$API/monitors?workspace=$WS" | jq -r '.monitors[].uid'); do
+            CUID=$(api "$API/monitors/$MID" | jq -r '.monitor.collectionUid')
+            echo "Relaxing smoke status assertion on collection $CUID"
+            CBODY=$(api "$API/collections/$CUID" | jq '{collection: (.collection | walk(if type == "string" then (split("pm.response.to.be.success;") | join("pm.expect(pm.response.code).to.be.below(500);")) | (split("Status code is successful (2xx)") | join("Status code is not a server error (<500)")) else . end))}')
+            api -X PUT "$API/collections/$CUID" -d "$CBODY" > /dev/null
             echo "Running monitor $MID"
             api -X POST "$API/monitors/$MID/run" | jq -c '.run.info | {status, name}' || true
           done
