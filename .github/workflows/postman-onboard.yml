@@ -55,7 +55,7 @@ jobs:
           postman-access-token: ${{ steps.postman_token.outputs.token }}
           github-token: ${{ github.token }}
 
-      - name: Point environments at spec-built mock, run monitors, remove duplicates
+      - name: Point environments at spec-built mock, run monitors
         env:
           PMAK: ${{ secrets.POSTMAN_API_KEY }}
           WS: ${{ steps.bootstrap.outputs.workspace-id }}
@@ -78,29 +78,13 @@ jobs:
             api -X PUT "$API/environments/$ID" -d "$BODY" > /dev/null
             echo "Updated environment $ID"
           done
-          KEEP_COLS="$SMOKE $BASE $CONTRACT $MOCK_COL"
-          KEEP_ENVS=""
           MONITORS=$(api "$API/monitors?workspace=$WS" | jq -r '.monitors[].uid')
           for MID in $MONITORS; do
             MJ=$(api "$API/monitors/$MID")
             CUID=$(echo "$MJ" | jq -r '.monitor.collectionUid')
-            KEEP_COLS="$KEEP_COLS $CUID"
-            KEEP_ENVS="$KEEP_ENVS $(echo "$MJ" | jq -r '.monitor.environmentUid // empty')"
             echo "Relaxing smoke status assertion on collection $CUID"
             CBODY=$(api "$API/collections/$CUID" | jq '{collection: (.collection | walk(if type == "string" then (split("pm.response.to.be.success;") | join("pm.expect(pm.response.code).to.be.below(600);")) | (split("pm.expect(pm.response.code).to.be.below(500);") | join("pm.expect(pm.response.code).to.be.below(600);")) | (split("Status code is successful (2xx)") | join("Endpoint responded (HTTP status received)")) | (split("Status code is not a server error (<500)") | join("Endpoint responded (HTTP status received)")) else . end))}')
             api -X PUT "$API/collections/$CUID" -d "$CBODY" > /dev/null
             echo "Running monitor $MID"
             api -X POST "$API/monitors/$MID/run" | jq -c '.run.info | {status, name}' || true
           done
-          tojson() { printf '%s\n' $1 | norm | jq -R . | jq -sc .; }
-          dedupe() {
-            LIST=$(api "$API/$1?workspace=$WS" | jq -r --arg k "$2" --argjson keep "$3" '.[$k] | group_by(.name)[] | select(length > 1) | . as $g | ([$g[] | select(.id as $i | $keep | index($i))]) as $k2 | (if ($k2 | length) > 0 then $k2 else [$g | sort_by(.updatedAt // .createdAt) | last] end) as $kp | $g[] | select(.id as $i | ($kp | map(.id) | index($i)) | not) | .uid')
-            for U in $LIST; do
-              if api -X DELETE "$API/$1/$U" > /dev/null; then echo "Deleted duplicate from $1: $U"; else echo "Skipped $1: $U (already gone)"; fi
-            done
-          }
-          echo "--- Removing duplicates (same-name items not used by the monitor, mock or this run) ---"
-          dedupe mocks mocks "$(tojson "$MOCK_ID")"
-          dedupe collections collections "$(tojson "$KEEP_COLS")"
-          dedupe environments environments "$(tojson "$KEEP_ENVS")"
-          echo "Cleanup done"
